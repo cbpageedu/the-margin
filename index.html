@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Margin — everything runs downhill</title>
+<style>
+@font-face{font-family:Archivo;font-style:normal;font-weight:100 900;font-stretch:62% 125%;src:url(fonts-258a93fe93.woff2) format('woff2');}
+@font-face{font-family:Newsreader;font-style:normal;font-weight:400;src:url(fonts-5bdc28f65f.woff2) format('woff2');}
+@font-face{font-family:Newsreader;font-style:italic;font-weight:400;src:url(fonts-a7be0dcaec.woff2) format('woff2');}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;src:url(fonts-ac5ee02bf5.woff2) format('woff2');}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;src:url(fonts-508790632d.woff2) format('woff2');}
+</style>
+<style>
+body{margin:0;background:#06080a}
+a{color:#9fb6c3}a:hover{color:#ffffff}
+@keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0.15}}
+.rec{animation:blink 1.2s steps(1) infinite}
+.clip-ice{background-image:url(img-3a92d03e7d.jpg);background-size:cover;background-position:center 40%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.dropcap::first-letter{float:left;font-family:Archivo,sans-serif;font-stretch:62%;font-weight:800;font-size:5.4em;line-height:0.8;margin:0.04em 0.12em 0 0}
+.mn{float:right;clear:right;width:216px;margin:8px -276px 22px 0;padding-top:9px;border-top:1px solid #d9622b;font-family:'IBM Plex Mono',monospace;font-size:12px;line-height:1.6;opacity:0.78}
+.mn b{display:block;margin-bottom:3px;font-weight:500;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:#d9622b}
+.mnl{float:left;clear:left;margin:8px 0 22px -300px;width:236px}
+.mnimg{display:block;width:100%;height:170px;object-fit:cover;margin-bottom:8px}
+article figure,article blockquote,article > aside:not(.mn){clear:both}
+@media (min-width:1280px){.mnw{float:left;clear:left;margin:8px 0 22px -300px;width:236px}}
+@media (min-width:1700px){article[style*="flex: 0 1 680px"],article[style*="max-width: 680px"]{flex-basis:760px !important;max-width:760px !important;font-size:22.5px !important}article[style*="max-width: 700px"]{max-width:780px !important}}
+@media (max-width:1180px){.mn,.mnl{float:none;width:auto;margin:0 0 22px}}
+@media (prefers-reduced-motion: reduce){.rec{animation:none}}
+</style>
+<style>html{scroll-behavior:smooth}</style>
+</head>
+<body>
+<main style="position: relative; background: #06080a; color: #dfe6ea; font-family: 'IBM Plex Mono', monospace; font-size: 16px; line-height: 1.6; width: 100%; overflow: hidden">
+
+
+<!-- ======================= HERO ======================= -->
+<header style="position: relative; height: 1080px; overflow: hidden; background: #0b0e11">
+  <img src="img-f5ea2ea46b.jpg" alt="Two climbers, tiny on a vast steep snow face, traversing a ledge on Kunyang Chhish East" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% 50%">
+  <div style="position: absolute; left: 5vw; right: 4vw; top: 40px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #c9d3d9">
+    <span>The Margin · on fear and risk outdoors</span>
+    <span>Cache Page · Fort Lewis College · 2026</span>
+  </div>
+  <p style="position: absolute; right: 19%; top: 66%; margin: 0 28px 0 0; text-align: right; font-size: 11px; line-height: 1.5; color: #e6ecef">two people.<br>look again. →</p>
+  <h1 style="position: absolute; left: 5vw; bottom: 210px; margin: 0; font-family: Archivo, sans-serif; font-stretch: 62%; font-weight: 800; font-size: clamp(140px, 21vw, 340px); line-height: 0.82; text-transform: uppercase; color: #eef3f6">The<br>Margin</h1>
+  <p style="position: absolute; left: 5vw; bottom: 156px; margin: 0; font-family: Newsreader, Georgia, serif; font-style: italic; font-size: 30px; color: #dfe6ea">Everything runs downhill.</p>
+  <ol style="position: absolute; left: 5vw; right: 4vw; bottom: 40px; margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; border-top: 1px solid rgba(223,230,234,0.3); padding-top: 18px">
+    <li><a href="#ice" style="text-decoration: none; color: #eef3f6"><span style="display: block; font-family: Archivo, sans-serif; font-stretch: 62%; font-weight: 800; font-size: 30px; text-transform: uppercase">I · Ice</span><span style="font-size: 13px; color: #eef3f6; text-shadow: 0 1px 10px rgba(0,0,0,0.85)">experiencing fear</span></a></li>
+    <li><a href="#snow" style="text-decoration: none; color: #eef3f6"><span style="display: block; font-family: Archivo, sans-serif; font-stretch: 62%; font-weight: 800; font-size: 30px; text-transform: uppercase">II · Snow</span><span style="font-size: 13px; color: #eef3f6; text-shadow: 0 1px 10px rgba(0,0,0,0.85)">managing fear</span></a></li>
+    <li><a href="#air" style="text-decoration: none; color: #eef3f6"><span style="display: block; font-family: Archivo, sans-serif; font-stretch: 62%; font-weight: 800; font-size: 30px; text-transform: uppercase">III · Air</span><span style="font-size: 13px; color: #eef3f6; text-shadow: 0 1px 10px rgba(0,0,0,0.85)">a relationship with fear</span></a></li>
+    <li><a href="#water" style="text-decoration: none; color: #eef3f6"><span style="display: block; font-family: Archivo, sans-serif; font-stretch: 62%; font-weight: 800; font-size: 30px; text-transform: uppercase">IV · Water</span><span style="font-size: 13px; color: #eef3f6; text-shadow: 0 1px 10px rgba(0,0,0,0.85)">fear and self-transformation</span></a></li>
+  </ol>
+</header>
+
+<!-- ======================= PROLOGUE ======================= -->
+<section style="padding: 160px 5vw 80px 8vw; background: #06080a; display: flex; justify-content: center">
+  <article style="flex: 0 1 680px; min-width: 0; font-family: Newsreader, Georgia, serif; font-size: 21px; line-height: 1.8; color: #c9d1d6">
+    <p class="dropcap" style="margin: 0 0 30px; color: #c9d1d6">I climb ice and alpine routes in the San Juans, and once the snow melts I paddle whitewater. People who don't do these things usually ask those of us who do the same question: why? The common answer is that we're wired for it, that we go looking for a feeling most people spend their lives avoiding. There's research that backs that up, and I'll get to it.</p>
+    <p style="margin: 0">I don't think that's the whole answer. This essay goes through three bad days of my own, one on ice, one in a snow gully at night, and one on a river, plus a fourth from a BASE jumper I interviewed, since I've never jumped off anything. Each one taught me something different about fear: what it's like when you caused it, what it takes to manage it for hours, what it looks like when someone lives with it on purpose, and what it does to you when it's someone else's life on the line. In all of them, what mattered was the margin: the distance between what you're doing and what kills you, and how honestly you measure it.</p>
+    <p style="margin: 30px 0 0">They run in the order everything in the mountains does. Ice, then snow, then air, then water. Downhill.</p>
+    <p style="margin: 48px 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 12px; line-height: 1.7; color: #7f8a91">A note on the pictures: the photographs and video stills are from other days in the mountains. None of them show the moments described here.</p>
+  </article>
+</section>
+
+<section style="padding: 60px 5vw 160px 8vw; background: #06080a; display: flex; flex-wrap: wrap; align-items: flex-end; column-gap: clamp(48px, 6vw, 120px); row-gap: 36px; justify-content: center">
+  <div style="flex: 0 0 auto">
+    <p style="margin: 0 0 20px; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #7f8a91">The easy answer</p>
+    <p class="clip-ice" style="margin: 0; font-family: Archivo, sans-serif; font-stretch: 62%; font-weight: 900; font-size: clamp(240px, 36vw, 560px); line-height: 0.8">149</p>
+    <p style="margin: 28px 0 0; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; line-height: 1.8; color: #7f8a91">Effect sizes · 39 studies · One meta-analysis</p>
+  </div>
+  <div style="flex: 1 1 420px; min-width: 0; max-width: 640px; padding-bottom: 40px">
+      <p style="margin: 0 0 20px; font-family: Newsreader, Georgia, serif; font-size: 21px; line-height: 1.75; color: #c9d1d6">Pooling decades of studies, McEwan and colleagues found that people in high-risk sports score <span style="color: #d9622b">higher on sensation seeking, extraversion and impulsivity</span> and <span style="color: #9fb6c3">lower on neuroticism and sensitivity to punishment</span>. They're wired differently. That's the claim the rest of this page tests.</p>
+      <p style="margin: 0; font-size: 12px; color: #7f8a91">McEwan, Boudreau, Curran &amp; Rhodes (2019), Journal of Research in Personality</p>
+  </div>
+</section>
+
+<!-- ======================= I · ICE ======================= -->
+<section id="ice" style="position: relative; height: 1180px; overflow: hidden; background: #0b0e11">
+  <img loading="lazy" decoding="async" src="img-49e7431092.jpg" alt="Lit only by a headlamp, a climber swings an ice tool into a wall of snow and ice at night" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 38%">
+  <h2 style="position: absolute; right: 4vw; top: 6%; margin: 0; font-family: Archivo, sans-serif; font-stretch: 62%; font-weight: 900; font-size: clamp(200px, 30vw, 480px); line-height: 0.8; text-transform: uppercase; color: #eef3f6; mix-blend-mode: overlay">Ice</h2>
+  <p style="position: absolute; right: 4vw; top: calc(6% + clamp(170px, 25vw, 400px)); margin: 0; font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: #eef3f6">I · Experiencing fear</p>
+  <p style="position: absolute; left: 5vw; bottom: 48px; margin: 0; font-size: 11px; color: #9aa5ab">Ice climbing</p>
+</section>
+
+<section style="padding: 160px 4vw 120px 8vw; background: #06080a; display: flex; justify-content: center">
+  <article style="flex: 0 1 680px; min-width: 0; font-family: Newsreader, Georgia, serif; font-size: 21px; line-height: 1.8; color: #c9d1d6">
+    <p class="dropcap" style="margin: 0 0 30px">It was late October, and I was out with a partner I had just met and didn't trust. On the way up, he spotted a rotten pillar of ice hanging under the biggest loaded bowl I had ever seen and wanted to climb it. I said absolutely not, and we skinned on to the base of the route we had actually come for.</p>
+    <aside class="mn mnw"><b>M5</b>A grade for mixed climbing, where ice tools go on rock as well as ice. Hard, not extreme.</aside>
+    <aside class="mn mnw"><b>Knifeblade</b>A thin steel spike, or piton, hammered into a crack as protection. A good one rings as it goes in.</aside>
+    <aside class="mn"><b>Loaded bowl</b>A slope where wind has piled up fresh snow. The likeliest place for an avalanche to start.</aside>
+    <aside class="mn"><b>Skinning</b>Walking uphill on skis, with grippy strips called skins stuck to the bases.</aside>
+    <aside class="mn"><b>Facets</b>Sugary, loose snow crystals that don't bond to anything, including the ice on top of them.</aside>
+    <p style="margin: 0 0 30px">From the base it looked thin but okay. It turned out to be a thin shell of ice over a layer of facets, on top of slabby rock. The pitch ended up being about M5, protected by two tied-off knifeblades, and by the time I figured that out I was already committed. Downclimbing wasn't an option. It was a spooky lead.</p>
+    <figure style="margin: 72px -120px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 12px">
+      <div><div style="position: relative; height: 520px; overflow: hidden"><img loading="lazy" decoding="async" src="img-11eddfc142.jpg" alt="A climber on blue ice in a narrow gully between red rock walls" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%"></div><p style="margin: 10px 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #7f8a91">Red-rock ice gully, November</p></div>
+      <div><div style="position: relative; height: 520px; overflow: hidden"><img loading="lazy" decoding="async" src="img-a80e87186a.jpg" alt="Looking up a rope to a leader on a short ice step beneath a dark cliff and heavy cloud" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 52%"></div><p style="margin: 10px 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #7f8a91">Early-season ice: a thin step over rock</p></div>
+    </figure>
+    <aside class="mn"><img loading="lazy" decoding="async" class="mnimg" src="img-5cae15ac09.jpg" alt="An old steel piton with an eye, driven into a crack in red sandstone"><b>Anchor</b>The pieces at the top of a pitch that hold everything: the belay, the lower, you. Usually three or more, so one can fail.</aside>
+    <aside class="mn mnw"><b>Lost Arrow · nut</b>A Lost Arrow is a thicker piton. A nut is a metal wedge slotted into a narrowing crack.</aside>
+    <p style="margin: 0">Of course, I took a long time to lead it. My partner was cold and complaining about how long I was taking, so I tried to build the anchor quickly. I hammered in a knifeblade and a Lost Arrow, set two nuts, and he started lowering me. I thought the knifeblade would hold. The anchor was loaded awkwardly, and I didn't take the time to fix it.</p>
+  </article>
+</section>
+
+<section style="padding: 40px 4vw 120px 8vw; background: #06080a">
+  <div style="max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px">
+    <figure style="margin: 0"><div style="position: relative; aspect-ratio: 9 / 16; overflow: hidden; background: #000"><img loading="lazy" decoding="async" src="img-243fbaf79c.jpg" alt="A headlamp flaring in a dark, icy gully" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%"></div></figure>
+    <figure style="margin: 0"><div style="position: relative; aspect-ratio: 9 / 16; overflow: hidden; background: #000"><img loading="lazy" decoding="async" src="img-86aed23f02.jpg" alt="A climber in a headlamp swinging an ice tool at a lit ice bulge" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%"></div></figure>
+    <figure style="margin: 0"><div style="position: relative; aspect-ratio: 9 / 16; overflow: hidden; background: #000"><img loading="lazy" decoding="async" src="img-5664707615.jpg" alt="Two climbers crowded into a narrow ice slot, one in a headlamp" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%"></div></figure>
+    <figure style="margin: 0"><div style="position: relative; aspect-ratio: 9 / 16; overflow: hidden; background: #000"><img loading="lazy" decoding="async" src="img-8fb9fc2815.jpg" alt="A headlamp far down a snow gully, the rope running toward it" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%"></div></figure>
+  </div>
+  <p style="max-width: 1180px; margin: 12px auto 0; font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #7f8a91">Video stills, a night climb</p>
+</section>
+
+<section style="position: relative; height: 1240px; overflow: hidden; background: #1a1d20">
+  <img loading="lazy" decoding="async" src="img-ca5ffaa379.jpg" alt="At night, a climber in a headlamp stands in an ice-choked gully, ropes running up to the belay" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 42%">
+  <p style="position: absolute; left: 5vw; bottom: 110px; margin: 0; max-width: 760px; font-family: Archivo, sans-serif; font-stretch: 62%; font-weight: 900; font-size: clamp(64px, 7.2vw, 118px); line-height: 0.88; text-transform: uppercase; color: #eef3f6">I nearly died because I rushed an anchor.</p>
+  <p style="position: absolute; right: 4vw; bottom: 44px; margin: 0; font-size: 11px; color: #9aa5ab">Video still, a night climb</p>
+</section>
+
+<section style="padding: 160px 4vw 120px 8vw; background: #06080a; display: flex; justify-content: center">
+  <article style="flex: 0 1 680px; min-width: 0; font-family: Newsreader, Georgia, serif; font-size: 21px; line-height: 1.8; color: #c9d1d6">
+    <aside class="mn"><b>Lowering</b>Your partner feeds rope through the anchor and lets you down to the ground. All your weight hangs on the anchor.</aside>
+    <p style="margin: 0 0 30px">Right as I went over the lip, I suddenly dropped about five feet and was caught. It turned out everything but the Lost Arrow had popped. For the rest of the way down, I was hanging from that one pin.</p>
+    <p style="margin: 0 0 96px">The climbing didn't nearly kill me; the anchor did. I rushed it because my partner was cold, and that's where my margin went. Not on the hard moves, but in a few minutes at the top that I didn't take seriously enough.</p>
+    <p style="margin: 0; font-family: Archivo, sans-serif; font-stretch: 62%; font-weight: 700; font-size: clamp(44px, 5vw, 72px); line-height: 0.98; text-transform: uppercase; color: #dfe6ea">I got down. <span style="color: #7f8a91">Not everyone does.</span></p>
+  </article>
+</section>
+
+<!-- Howse Peak -->
+<section style="position: relative; height: 1080px; overflow: hidden; background: #0b0e11">
+  <img loading="lazy" decoding="async" src="img-3bb18acfd3.jpg" alt="Black and white view of Howse Peak in a row of peaks above forest, from the Icefields Parkway" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%">
+  <p style="position: absolute; left: 5vw; top: 48px; margin: 0; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #c9d3d9">Howse Peak · Banff National Park · 16 April 2019</p>
+  <h2 style="position: absolute; left: 5vw; bottom: 120px; margin: 0; max-width: 960px; font-family: Archivo, sans-serif; font-stretch: 62%; font-weight: 800; font-size: clamp(76px, 9vw, 150px); line-height: 0.84; text-transform: uppercase; color: #eef3f6">Three of the best, on the way down</h2>
+  <p style="position: absolute; left: 5vw; bottom: 48px; margin: 0; font-size: 11px; color: #8f9aa1">Howse Peak (centre) from the Icefields Parkway. The view a passing climber had that afternoon.</p>
+</section>
+
+<section style="padding: 140px 4vw 160px 8vw; background: #06080a; display: flex; flex-wrap: wrap; gap: 72px; justify-content: center">
+  <article style="flex: 1 1 560px; min-width: 0; max-width: 680px; font-family: Newsreader, Georgia, serif; font-size: 21px; line-height: 1.8; color: #c9d1d6">
+    <p style="margin: 0 0 30px">Hansjörg Auer, David Lama and Jess Roskelley climbed a new variation on the 1,000-metre east face of Howse Peak in under seven hours. Their phones and cameras recorded nearly every step. On the way down, an avalanche swept the basin they were descending into.</p>
+    <p style="margin: 0 0 30px">They were three of the best alpinists in the world. They picked their line, read the conditions, and climbed it fast. By 12:41 they were on the summit. Whatever call they made that morning held up through the hard part.</p>
+    <p style="margin: 0 0 30px">The avalanche hit on the descent, after the summit and after the part anyone would call the risky part. The last photo from their cameras was taken at 13:27, at the bottom of a rappel (a controlled slide down a fixed rope). About half an hour later, someone on the road photographed the slide. None of the three survived.</p>
+    <p style="margin: 0 0 30px">I keep coming back to the order of that. The danger didn't show up where they were paying the most attention. It showed up on the way down, once the part they had prepared for was over. That's exactly where my anchor failed.</p>
+    <p style="margin: 0; font-size: 12px; font-family: 'IBM Plex Mono', monospace; color: #5f6a71">Roskelley, J. (2020), American Alpine Journal</p>
+  </article>
+  <aside style="flex: 0 1 300px; min-width: 0; align-self: flex-start; border-top: 1px solid #2a3036; padding-top: 24px">
+    <p style="margin: 0 0 14px; font-size: 15px"><span style="display: inline-block; width: 64px; color: #9fb6c3">05:51</span>leave camp</p>
+    <p style="margin: 0 0 14px; font-size: 15px"><span style="display: inline-block; width: 64px; color: #9fb6c3">12:41</span>summit, 3,295 m</p>
+    <p style="margin: 0 0 14px; font-size: 15px"><span style="display: inline-block; width: 64px; color: #9fb6c3">13:27</span>last photo, foot of a rappel</p>
+    <p style="margin: 0 0 14px; font-size: 15px; color: #d9622b"><span style="display: inline-block; width: 64px">13:58</span>avalanche photographed from the road</p>
+  </aside>
+</section>
+
+<!-- hinge: ice to snow -->
+<section style="position: relative; height: 900px; overflow: hidden; background: #8d9297">
+  <img loading="lazy" decoding="async" src="img-afd3a5fdeb.jpg" alt="Black and white photo of a long line of rescuers probing avalanche debris below a snowy peak" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%">
+  <p style="position: absolute; left: 5vw; right: 4vw; top: 10%; margin: 0; font-family: Archivo, sans-serif; font-stretch: 62%; font-weight: 900; font-size: clamp(70px, 8.4vw, 136px); line-height: 0.86; text-transform: uppercase; color: #0d1114; mix-blend-mode: multiply">Snow doesn't care how good you are.</p>
+  <p style="position: absolute; right: 4vw; bottom: 40px; margin: 0; font-size: 11px; color: #0d1114">A probe line searches avalanche debris, Crown Butte</p>
+</section>
+
+<!-- ======================= II · SNOW (the page goes white) ======================= -->
+<section id="snow" style="position: relative; height: 1160px; overflow: hidden; background: #eceff1">
+  <img loading="lazy" decoding="async" src="img-c744a39341.jpg" alt="A hooded figure in a black shell, head bowed, poles planted in fresh snow as low cloud closes the valley" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%">
+  <h2 style="position: absolute; left: 5vw; top: 6%; margin: 0; font-family: Archivo, sans-serif; font-stretch: 62%; font-weight: 900; font-size: clamp(200px, 30vw, 480px); line-height: 0.8; text-transform: uppercase; color: #15191c; mix-blend-mode: multiply">Snow</h2>
+  <p style="position: absolute; left: 5vw; top: calc(6% + clamp(170px, 25vw, 400px)); margin: 0; font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: #15191c">II · Managing fear</p>
+  <p style="position: absolute; right: 4vw; bottom: 48px; margin: 0; font-size: 11px; color: #3e464c">Mountaineering · fresh snow, October</p>
+</section>
+
+<section style="padding: 160px 4vw 120px 8vw; background: #eceff1; color: #15191c; display: flex; justify-content: center">
+  <article style="flex: 0 1 680px; min-width: 0; font-family: Newsreader, Georgia, serif; font-size: 21px; line-height: 1.8; color: #262c31">
+    <p class="dropcap" style="margin: 0 0 30px">Second Gully is about a thousand feet of WI3 on the east face of Eureka Mountain, near Silverton. The meteogram showed snow, but only after 11 p.m. and less than two inches of it. That seemed like enough margin, so John and I drove to Silverton after class, skinned up to the base of the route, and got there at sunset.</p>
+    <aside class="mn"><b>WI3</b>Water-ice grade 3: steep in places, but with rests. Moderate for an experienced ice climber.</aside>
+    <aside class="mn mnw"><b>Meteogram</b>An hour-by-hour forecast chart for one exact spot in the mountains.</aside>
+    <aside class="mn"><b>Lead · belay</b>The leader climbs first and places protection. The belayer, below, manages the rope that would catch a fall.</aside>
+    <aside class="mn mnw"><b>Ice screw</b>A hollow threaded tube screwed into the ice as protection.</aside>
+    <p style="margin: 0">John took the first lead. It took him a while, but eventually he yelled down and put me on belay. By then it was pitch black and we were climbing by headlamp. It was a cold belay, cold enough that my toes went numb and I came close to frostbite. I led pitch two, which was short, quick and easy, and kept going through pitch three because the last one had been too short for my taste. I ran it out a full 70 meters and placed very little protection, in the interest of time and because the terrain was easy. I built an anchor on two screws and started belaying John up.</p>
+  </article>
+</section>
+
+<section style="position: relative; height: 1080px; overflow: hidden; background: #06080a">
+  <img loading="lazy" decoding="async" src="img-078a254ba8.jpg" alt="A lone figure with a headlamp standing in a dark snowy valley under a starry sky" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%">
+  <p style="position: absolute; left: 5vw; top: 140px; margin: 0; max-width: 820px; font-family: Archivo, sans-serif; font-stretch: 62%; font-weight: 900; font-size: clamp(64px, 7.2vw, 118px); line-height: 0.88; text-transform: uppercase; color: #eef3f6">Not an inch or two after eleven.</p>
+  <p style="position: absolute; right: 5vw; bottom: 48px; margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #9aa5ab">Night, Yosemite Valley · Jason Strull / Unsplash</p>
+</section>
+
+<section style="padding: 160px 4vw 120px 8vw; background: #eceff1; color: #15191c; display: flex; justify-content: center">
+  <article style="flex: 0 1 680px; min-width: 0; font-family: Newsreader, Georgia, serif; font-size: 21px; line-height: 1.8; color: #262c31">
+    <aside class="mn"><b>Storm slab</b>A layer of new snow that breaks away as one piece and slides.</aside>
+    <aside class="mn"><b>Slough</b>Loose snow pouring downhill like sand, without breaking off as a slab. Also spelled sluff.</aside>
+    <p style="margin: 0 0 30px">By this point it was snowing hard, far more than an inch or two, and I was getting uneasy. John eventually made it up, and it just kept snowing harder. Right below the belay, he kicked off a storm slab that sloughed hard down the gully. We both knew it was time to bail, and to move fast.</p>
+    <figure style="margin: 72px -120px">
+      <div style="position: relative; height: 600px; overflow: hidden">
+        <img loading="lazy" decoding="async" src="img-1aa9023471.jpg" alt="A powder avalanche billowing down a glaciated mountain face" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%">
+      </div>
+      <figcaption style="margin-top: 12px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #5c656b">A powder avalanche on Mont Blanc. Not Eureka, but the same physics, and the same direction: down whatever channel is below it.</figcaption>
+    </figure>
+    <aside style="margin: 72px 0 72px -40px; padding: 4px 0 4px 36px; border-left: 2px solid #d9622b">
+      <p style="margin: 0 0 14px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #5c656b">Research · Barlow, Woodman &amp; Hardy (2013)</p>
+      <p style="margin: 0 0 18px; font-family: Archivo, sans-serif; font-stretch: 62%; font-weight: 800; font-size: clamp(34px, 3.4vw, 50px); line-height: 1; text-transform: uppercase; color: #15191c">Not thrill seekers.</p>
+      <p style="margin: 0; font-size: 18px; line-height: 1.7; color: #3a4248">Barlow, Woodman and Hardy compared mountaineers with skydivers. The skydivers scored high on sensation seeking. The mountaineers didn't. What drew them was the chance to regulate their emotions and to feel in control of their own lives, and they expected the mountains to give them that. On a mountain, fear isn't the point. Managing it is.</p>
+    </aside>
+    <blockquote style="margin: 96px -120px; font-family: Archivo, sans-serif; font-stretch: 62%; font-weight: 800; font-size: clamp(54px, 5.4vw, 84px); line-height: 0.95; text-transform: uppercase; color: #15191c">Internally panicking, but staying composed.</blockquote>
+    <aside class="mn"><b>V-thread</b>A tunnel drilled through the ice with a screw and threaded with cord to rappel from. It costs only the cord.</aside>
+    <aside class="mn"><b>Simul-rap</b>Both climbers rappelling the same rope at once, each one's weight holding the other.</aside>
+    <p style="margin: 0 0 30px">John took the first rappel, and it went fine. I followed, and we ended up sitting under a bulge of ice, internally panicking but staying composed. We drilled a V-thread, and John rappelled first again. As he was going down, I watched slough from the upper gully come pouring down and hit him. He lost his footing for a moment, waited for it to pass, and then went down the rope as fast as he could. I got on right after him and basically ran down the gully on rappel, taking a few more minor hits of slough. John looked rather unhappy when I got to the bottom. On the last pitch we simul-rappelled as fast as we could, pulled the rope, and ran out of the gully. John dug a quick pit at the base and said the snowpack looked really bad.</p>
+    <aside class="mn"><b>Snow pit</b>A hole dug down through the snowpack to see its layers and test how well they stick together.</aside>
+    <figure style="margin: 72px -120px">
+      <div style="position: relative; height: 520px; overflow: hidden">
+        <img loading="lazy" decoding="async" src="img-7761f2a6ac.jpg" alt="A wide river valley below steep mountainsides, a rocky riverbed in the foreground" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%">
+      </div>
+      <figcaption style="margin-top: 12px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #5c656b">The Animas River at Eureka, in summer. In winter, everything above it drains toward this valley.</figcaption>
+    </figure>
+    <aside class="mn"><b>Avalanche path</b>A track that snow slides down again and again, often all the way to the valley floor.</aside>
+    <p style="margin: 0 0 96px">This gully is especially dangerous because of how much terrain sits above it, all of it feeding into the line you climb and rappel. Below it, the Animas runs through a box canyon, so a slide there wouldn't just bury you; it would carry you over the edge. The ski out crosses a series of huge avalanche paths. We crossed them one at a time and skinned as fast as we possibly could in between. We were very relieved to make it back to the car. The forecast had given us our margin, and the storm showed up hours early and took it.</p>
+    <p style="margin: 0; font-family: Archivo, sans-serif; font-stretch: 62%; font-weight: 700; font-size: clamp(44px, 5vw, 72px); line-height: 0.98; text-transform: uppercase; color: #15191c">I've never jumped off anything. <span style="color: #6b747a">So I asked someone who has.</span></p>
+  </article>
+</section>
+
+<!-- ======================= III · AIR ======================= -->
+<section id="air" style="position: relative; height: 1080px; overflow: hidden; background: #1b1610">
+  <img loading="lazy" decoding="async" src="img-e3c607eb39.jpg" alt="Seen from above, a wingsuit pilot in yellow leaves the exit point high over a valley" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%">
+  <div style="position: absolute; inset: 28px; pointer-events: none">
+    <div style="position: absolute; left: 0; top: 0; width: 44px; height: 44px; border-left: 2px solid #fff1e0; border-top: 2px solid #fff1e0"></div>
+    <div style="position: absolute; right: 0; top: 0; width: 44px; height: 44px; border-right: 2px solid #fff1e0; border-top: 2px solid #fff1e0"></div>
+    <div style="position: absolute; left: 0; bottom: 0; width: 44px; height: 44px; border-left: 2px solid #fff1e0; border-bottom: 2px solid #fff1e0"></div>
+    <div style="position: absolute; right: 0; bottom: 0; width: 44px; height: 44px; border-right: 2px solid #fff1e0; border-bottom: 2px solid #fff1e0"></div>
+  </div>
+  <p style="position: absolute; left: 7vw; top: 52px; margin: 0; font-size: 14px; letter-spacing: 0.1em; color: #fff1e0"><span class="rec" style="color: #ff3b30">●</span> REC</p>
+  <p style="position: absolute; right: 60px; top: 52px; margin: 0; font-size: 14px; letter-spacing: 0.1em; color: #fff1e0">00:00:01:12</p>
+  <h2 style="position: absolute; right: 60px; bottom: 120px; margin: 0; font-family: Archivo, sans-serif; font-stretch: 62%; font-weight: 900; font-size: clamp(200px, 30vw, 480px); line-height: 0.8; text-transform: uppercase; color: #fff1e0; text-shadow: 0 2px 30px rgba(20,10,0,0.4)">Air</h2>
+  <p style="position: absolute; right: 60px; bottom: 72px; margin: 0; font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: #fff1e0">III · A relationship with fear</p>
+  <p style="position: absolute; left: 7vw; bottom: 72px; margin: 0; font-size: 11px; color: #fff1e0">An interview with a BASE jumper · CAM ▸ Sass Pordoi</p>
+</section>
+
+<section style="padding: 64px 4vw 100px 8vw; background: #110d09">
+  <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
+    <figure style="margin: 0">
+      <div style="position: relative; aspect-ratio: 3 / 2; overflow: hidden"><img loading="lazy" decoding="async" src="img-8ef9e6cfc7.jpg" alt="A jumper pushing off the sandstone edge at the Spoon Fed exit near Moab" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"><span style="position: absolute; left: 12px; top: 10px; font-size: 12px; color: #fff1e0">00:00:00:00</span></div>
+      <figcaption style="margin-top: 10px; font-size: 11px; color: #a8978a">Exit ▸ Spoon Fed, Moab</figcaption>
+    </figure>
+    <figure style="margin: 0">
+      <div style="position: relative; aspect-ratio: 3 / 2; overflow: hidden"><img loading="lazy" decoding="async" src="img-5d7ceff30a.jpg" alt="A jumper leaving a rock exit, seen from above" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"><span style="position: absolute; left: 12px; top: 10px; font-size: 12px; color: #fff1e0">00:00:00:14</span></div>
+      <figcaption style="margin-top: 10px; font-size: 11px; color: #a8978a">Away from the wall ▸ Sass Pordoi</figcaption>
+    </figure>
+    <figure style="margin: 0">
+      <div style="position: relative; aspect-ratio: 3 / 2; overflow: hidden"><img loading="lazy" decoding="async" src="img-6bd02cb91e.jpg" alt="Two jumpers in freefall over a green valley" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"><span style="position: absolute; left: 12px; top: 10px; font-size: 12px; color: #fff1e0">00:00:01:20</span></div>
+      <figcaption style="margin-top: 10px; font-size: 11px; color: #a8978a">Freefall ▸ Sass Pordoi</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section style="padding: 100px 4vw 140px 8vw; background: #110d09; display: flex; flex-wrap: wrap; gap: 72px; justify-content: center">
+  <aside style="flex: 0 1 340px; min-width: 0">
+    <div style="position: relative; height: 500px; overflow: hidden">
+      <img loading="lazy" decoding="async" src="img-d8335755af.jpg" alt="Three wingsuit jumpers, backs to the camera, walking to an exit point above a valley town" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 62% 50%">
+      <p style="position: absolute; left: 14px; top: 12px; margin: 0; font-size: 12px; color: #fff1e0">❚❚ STANDBY</p>
+    </div>
+    <p style="margin: 18px 0 0; font-size: 12px; line-height: 1.8; color: #a8978a">A BASE jumper · 209 jumps<br>Skydiving since 2024<br>Interviewed online, 2026</p>
+  </aside>
+  <article style="flex: 1 1 560px; min-width: 0; max-width: 700px; color: #f1e6da">
+    <p style="margin: 0 0 64px; font-family: Newsreader, Georgia, serif; font-size: 21px; line-height: 1.8; color: #d9cbbd">BASE jumping means parachuting off a fixed object instead of out of a plane: a Building, an Antenna, a Span (a bridge), or the Earth itself, usually a cliff. The jumper I talked to started skydiving in 2024, did a tandem BASE jump strapped to an experienced jumper, then bought their own gear and took a week-long course in Twin Falls, Idaho. They've made 209 BASE jumps since. I climb things that scare me, but I've never stepped off one, so I wanted to ask someone who does it on purpose what they do with the fear.</p>
+    <p style="margin: 0 0 10px; font-size: 13px; color: #ffb000">How did you get into BASE?</p>
+    <p style="margin: 0 0 56px; font-family: Newsreader, Georgia, serif; font-size: 23px; line-height: 1.7">I started skydiving in 2024. Through skydiving I met some incredible people and was exposed to a whole new world of opportunities and perspectives. One of my new friends had BASE jumped a few times, and opened the doors for me to get training and my first jumps. I tried a tandem BASE jump first, then purchased my own gear, and signed up for a week-long course in Twin Falls, Idaho.</p>
+    <p style="margin: 0 0 10px; font-size: 13px; color: #ffb000">How many jumps have you done?</p>
+    <p style="margin: 0 0 56px; font-family: Newsreader, Georgia, serif; font-size: 23px; line-height: 1.7">I have done 209 BASE jumps.</p>
+    <p style="margin: 0 0 10px; font-size: 13px; color: #ffb000">What's keeping you in the sport after the first few jumps?</p>
+    <p style="margin: 0 0 56px; font-family: Newsreader, Georgia, serif; font-size: 23px; line-height: 1.7">Just like any other outdoor fun, BASE is so much more than just show up and jump. It's about building community, seeking out education and opportunities to learn and grow, travel, etc. The stakes are high, and that demands the absolute best of me. It forces me out of my comfort zone and rewards dedication and humility with an experience like nothing else.</p>
+    <p style="margin: 0 0 10px; font-size: 13px; color: #ffb000">Walk me through the last minute or two before a jump.</p>
+    <p style="margin: 0 0 56px; font-family: Newsreader, Georgia, serif; font-size: 23px; line-height: 1.7">In the moments before a jump, I am confirming conditions, thoroughly checking my equipment, and clearing my mind of everything but the task at hand. I will send texts or satellite messages updating my emergency contacts with my plans and when to expect to hear from me. A group may check each other's gear and discuss any relevant points. These moments can be silent or full of laughs with friends, because the preparation happens long before. In the final moments, I mentally walk through the plan and any reactions to potential unplanned events.</p>
+    <p style="margin: 0 0 10px; font-size: 13px; color: #ffb000">What does free fall feel like?</p>
+    <p style="margin: 0 0 56px; font-family: Newsreader, Georgia, serif; font-size: 23px; line-height: 1.7">Free fall from a fixed object feels like you would expect, at first. Your stomach drops and your mind scrambles for a sense of control. It causes the body and mind to feel overwhelmed, panicked, desperate to survive, reacting completely on instinct. Part of the growth in this sport comes from learning to focus and allow those instincts to evolve into presence and performance. The intensity and sensation creates an opportunity to be completely present in the moment. Nothing else exists or matters.</p>
+    <figure style="margin: 24px 0 72px">
+      <div style="position: relative; height: 640px; overflow: hidden"><img loading="lazy" decoding="async" src="img-f1d669d6a0.jpg" alt="Silhouette of a BASE jumper in freefall beside a cliff, Half Dome behind at dusk" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%"></div>
+      <figcaption style="margin-top: 12px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #8a7b6f">Freefall beside a cliff, Yosemite · Lane Smith / Unsplash</figcaption>
+    </figure>
+    <p style="margin: 0 0 10px; font-size: 13px; color: #ffb000">Are you still afraid when you jump?</p>
+    <p style="margin: 0 0 56px; font-family: Newsreader, Georgia, serif; font-size: 23px; line-height: 1.7">Every. Single. Time. And I won't jump without it.</p>
+    <blockquote style="margin: 0 -80px 64px; padding: 40px 0; border-top: 1px solid #3a2c20; border-bottom: 1px solid #3a2c20; font-family: Archivo, sans-serif; font-stretch: 62%; font-weight: 800; font-size: clamp(48px, 5vw, 76px); line-height: 0.95; text-transform: uppercase; color: #fff1e0">Every. Single. Time.</blockquote>
+    <p style="margin: 0 0 10px; font-size: 13px; color: #ffb000">What do you do with fear when it shows up?</p>
+    <p style="margin: 0 0 56px; font-family: Newsreader, Georgia, serif; font-size: 23px; line-height: 1.7">Fear is a friend, a warning, a notification. Fear is my mind acknowledging risk and reminding me how much I love being alive. Like any emotion, it demands to be seen and heard and validated. I have earned my nervous system's trust over time and through consistency, which allows me to acknowledge what it is telling me, and still decide to jump.</p>
+    <p style="margin: 0 0 10px; font-size: 13px; color: #ffb000">Tell me about the last time you walked away from a jump. Why, and how did you feel after?</p>
+    <p style="margin: 0 0 56px; font-family: Newsreader, Georgia, serif; font-size: 23px; line-height: 1.7">I've walked away from so many jumps during my short time in the sport. The last time was to support a friend making a conservative decision based on weather and conditions. While myself and others with us were ready and willing to jump, he was hesitant and on edge. I chose to encourage his conservative approach and foster that friendship. I have never regretted walking away from a jump.</p>
+        <aside class="mn mnl"><b>Exit</b>The edge, ledge or object a BASE jump starts from. "Established" exits have been measured and jumped before.</aside>
+    <p style="margin: 0 0 10px; font-size: 13px; color: #ffb000">How do you decide an exit is worth jumping?</p>
+    <p style="margin: 0 0 56px; font-family: Newsreader, Georgia, serif; font-size: 23px; line-height: 1.7">There are many established exits. Someone has taken the measurements and proven that it can be done. This is not always the case. It's my responsibility to take my own measurements, assess conditions, and make my own decision. My acceptable level of risk and technical ability is my own, and I choose my exits conservatively.</p>
+        <aside class="mn mnl"><b>BFL</b>The BASE Fatality List: a running record of every known BASE death, with a short report on what happened.</aside>
+    <p style="margin: 0 0 10px; font-size: 13px; color: #ffb000">Do you read the BFL? What do you take from it?</p>
+    <p style="margin: 0 0 56px; font-family: Newsreader, Georgia, serif; font-size: 23px; line-height: 1.7">The BASE Fatality List is an invaluable tool. When a BASE jumper dies jumping, or “goes in,” a report is produced explaining the circumstances. It is an opportunity to learn and reflect and make informed decisions moving forward. I read every post, multiple times, and discuss it with my jumping partners.</p>
+    <p style="margin: 0 0 10px; font-size: 13px; color: #ffb000">How has losing people in the sport affected how you jump, if it has?</p>
+    <p style="margin: 0 0 56px; font-family: Newsreader, Georgia, serif; font-size: 23px; line-height: 1.7">I have not lost anyone close to me, yet. I hope I never do. But people close to me have, and I have watched communities mourn when someone they love goes in. The loss cannot be dismissed or minimized. It has to be felt and experienced. It is also an opportunity to learn and grow. I tend to lean more towards the conservative side of decision-making, and every incident affirms my approach.</p>
+    <blockquote style="margin: 0 -80px 64px; padding: 40px 0; border-top: 1px solid #3a2c20; border-bottom: 1px solid #3a2c20; font-family: Archivo, sans-serif; font-stretch: 62%; font-weight: 800; font-size: clamp(48px, 5vw, 76px); line-height: 0.95; text-transform: uppercase; color: #fff1e0">I have never regretted walking away from a jump.</blockquote>
+    <p style="margin: 0 0 10px; font-size: 13px; color: #ffb000">Most people think BASE jumpers are daredevils with a death wish. What do they get wrong, and what do they get right?</p>
+    <p style="margin: 0 0 56px; font-family: Newsreader, Georgia, serif; font-size: 23px; line-height: 1.7">I can only speak for myself. I am not an adrenaline junkie or some reckless person with no respect for my life. I don't BASE jump for a “fix” or to “feel something.” I seek presence and challenging situations that demand the best of me. It has made me value my life more than before and has taught me balance and control.</p>
+    <p style="margin: -36px 0 56px; font-family: Newsreader, Georgia, serif; font-size: 23px; line-height: 1.7">That being said, every activity is composed of all personality types. I know jumpers who are reckless and they do not tend to last long in these spaces.</p>
+    <p style="margin: 0 0 10px; font-size: 13px; color: #ffb000">What do people close to you think about what you do?</p>
+    <p style="margin: 0 0 56px; font-family: Newsreader, Georgia, serif; font-size: 23px; line-height: 1.7">The people close to me are diverse in their reactions to and feelings about BASE. Some don't understand, and it is not my job to convince them or force them to accept or embrace my choices. The ones who know me deeply have sought to listen and understand, and can see what this has done for my life.</p>
+    <p style="margin: -36px 0 56px; font-family: Newsreader, Georgia, serif; font-size: 23px; line-height: 1.7">It isn't always pretty. It has distanced me from people, and even been the reason for relationships ending. I don't hold it against anyone who doesn't want to be exposed to the deadly potential of BASE.</p>
+    <p style="margin: 0 0 10px; font-size: 13px; color: #ffb000">Research points to higher sensation seeking and impulsivity. Does that ring any bells for you and the people you jump with?</p>
+    <p style="margin: 0 0 56px; font-family: Newsreader, Georgia, serif; font-size: 23px; line-height: 1.7">It doesn't just ring bells, but alarms! I choose my partners very carefully, and I have found myself surrounded by people seeking experience, while prioritizing longevity. Impulsivity and reckless decision-making tend to be the factors that thin the herd in BASE.</p>
+    <p style="margin: 0 0 10px; font-size: 13px; color: #ffb000">What would you tell someone like me: someone who does “risky” climbs in the mountains, but has never jumped?</p>
+    <p style="margin: 0 0 56px; font-family: Newsreader, Georgia, serif; font-size: 23px; line-height: 1.7">When someone in my sphere of influence shows an interest in BASE, I do my best to show them an accurate and complete picture of what it looks like for me, what is possible for them, and how to find their way into the activity in the most responsible way. I would never encourage someone to get into BASE jumping, but I would do everything in my power to set them up for success if they decided to do so.</p>
+  </article>
+</section>
+
+<section style="position: relative; height: 1000px; overflow: hidden; background: #8f8a84">
+  <img loading="lazy" decoding="async" src="img-01faae7933.jpg" alt="Taft Point, a granite cliff above Yosemite Valley, with a tiny figure at its edge" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 30% 50%">
+  <p style="position: absolute; right: 4vw; top: -3%; margin: 0; font-family: Archivo, sans-serif; font-stretch: 62%; font-weight: 900; font-size: clamp(300px, 40vw, 620px); line-height: 1; color: #1b1610; mix-blend-mode: multiply">15</p>
+  <p style="position: absolute; left: 28%; top: 33%; margin: 0 0 0 24px; font-size: 11px; color: #1b1610">← Taft Point</p>
+  <div style="position: absolute; right: 4vw; bottom: 64px; max-width: 520px; color: #fff1e0">
+    <p style="margin: 0 0 12px; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase">Seconds · Yosemite · 16 May 2015</p>
+    <p style="margin: 0 0 12px; font-family: Newsreader, Georgia, serif; font-size: 32px; line-height: 1.2">Dean Potter and Graham Hunt had flown the line about a dozen times. This time they were in the air about fifteen seconds.</p>
+    <p style="margin: 0; font-size: 12px; color: #e4d6c6">BASE Fatality List, entry BFL257</p>
+  </div>
+</section>
+
+<section style="padding: 140px 4vw 160px 8vw; background: #110d09; display: flex; justify-content: center">
+  <article style="flex: 0 1 680px; min-width: 0; font-family: Newsreader, Georgia, serif; font-size: 21px; line-height: 1.8; color: #d9cbbd">
+    <aside class="mn"><b>Wingsuit</b>A suit with fabric between the arms and legs. It turns a fall into a fast glide, close to the terrain.</aside>
+    <p style="margin: 0 0 30px">Dean Potter was one of the most experienced wingsuit pilots in the world. On 16 May 2015, he and Graham Hunt jumped from Taft Point in the evening and flew toward a notch in a ridge below. Neither made it through. A helicopter crew found them the next morning.</p>
+    <p style="margin: 0 0 30px">The BASE Fatality List records deaths like theirs as reports, not obituaries: the exit, the line, the conditions, and what probably went wrong. The jumper I interviewed reads every entry more than once and goes over each one with their jumping partners. They haven't lost anyone close yet, but they've watched whole communities grieve, and they said every incident confirms their conservative approach.</p>
+    <p style="margin: 0 0 30px">That's the relationship with fear in this chapter. They don't try to get rid of it, and they don't chase it. They keep it close, study it, and still decide to jump. In BASE, the margin is measured in seconds and feet, so the jumpers who last are the ones who build it on the ground, long before they get to the exit.</p>
+    <p style="margin: 0 0 96px; font-size: 12px; font-family: 'IBM Plex Mono', monospace; color: #8a7b6f">BASE Fatality List, BFL257</p>
+    <p style="margin: 0; font-family: Archivo, sans-serif; font-stretch: 62%; font-weight: 700; font-size: clamp(44px, 5vw, 72px); line-height: 0.98; text-transform: uppercase; color: #f1e6da">Everything that falls <span style="color: #8a7b6f">ends up in the river.</span></p>
+  </article>
+</section>
+
+<!-- ======================= IV · WATER ======================= -->
+<section id="water" style="position: relative; height: 1240px; overflow: hidden; background: #07110f">
+  <img loading="lazy" decoding="async" src="img-37d9602987.jpg" alt="Looking down a narrow gorge at a kayaker in a torrent of white water between dark boulders" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%">
+  <h2 style="position: absolute; left: 5vw; bottom: 130px; margin: 0; font-family: Archivo, sans-serif; font-stretch: 62%; font-weight: 900; font-size: clamp(160px, 23vw, 380px); line-height: 0.8; text-transform: uppercase; color: #e3ece8; opacity: 0.92">Water</h2>
+  <p style="position: absolute; left: 5vw; bottom: 84px; margin: 0; font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: #e3ece8">IV · Fear and self-transformation</p>
+  <p style="position: absolute; right: 4vw; bottom: 40px; margin: 0; font-size: 11px; color: #9fb2aa">Kayaking · Hazard Creek, Idaho</p>
+</section>
+
+<section style="padding: 160px 4vw 120px 8vw; background: #07110f; display: flex; justify-content: center">
+  <article style="flex: 0 1 680px; min-width: 0; font-family: Newsreader, Georgia, serif; font-size: 21px; line-height: 1.8; color: #c3d1cb">
+    <p class="dropcap" style="margin: 0 0 30px">The third one isn't really mine. I was paddling Waterton Canyon with a friend when I watched him swim under a log.</p>
+    <aside class="mn"><b>Swim</b>In kayaking, coming out of your boat in moving water.</aside>
+    <aside class="mn"><b>Strainer</b>Anything in the current that lets water through but not a body: a fallen tree, a logjam, a fence. The most dangerous thing on a river.</aside>
+    <p style="margin: 0 0 30px">A log across a river is the thing kayakers are taught to fear most. Water flows through it, but a person gets pinned against it or pulled under. One second he was upright above it, and the next his boat was against the log and he was gone. Not flipped, not swimming next to his boat. Under the log.</p>
+    <figure style="margin: 72px -120px">
+      <div style="position: relative; height: 560px; overflow: hidden">
+        <img loading="lazy" decoding="async" src="img-2294a43478.jpg" alt="Two people standing beside a huge logjam of bleached trees piled across a clear mountain river" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%">
+      </div>
+      <figcaption style="margin-top: 12px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #7f948b">A logjam on the Soča, Slovenia. To a river, this is a sieve.</figcaption>
+    </figure>
+    <p style="margin: 0 0 30px">It was about two seconds, and they were very long. I couldn't reach him from where I was, and I couldn't see him. All I could do was watch the spot where he went under. I really thought he was going to die.</p>
+    <blockquote style="margin: 96px -120px; font-family: Archivo, sans-serif; font-stretch: 62%; font-weight: 800; font-size: clamp(54px, 5.4vw, 84px); line-height: 0.95; text-transform: uppercase; color: #e3ece8">I really thought he was going to die.</blockquote>
+    <aside class="mn"><b>Eddy</b>Calm water behind a rock or a bend, where the current curls back upstream. The only place in a rapid you can stop.</aside>
+    <p style="margin: 0 0 30px">Then he came out on the downstream side. I sprinted after him in my kayak, caught the smallest eddy I've ever caught, grabbed him, and got him out.</p>
+    <aside class="mn"><b>Pinned</b>A boat held against an obstacle by the weight of the water. It can take tons of force to move.</aside>
+    <p style="margin: 0 0 30px">His boat was hopelessly pinned in the log. It took both of us a long time to push it under and through.</p>
+    <figure style="margin: 72px -120px; display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 12px">
+      <div><div style="position: relative; height: 460px; overflow: hidden"><img loading="lazy" decoding="async" src="img-0c6dea65c3.jpg" alt="The South Platte River running through a steep winter canyon beside a dirt road" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%"></div><p style="margin: 10px 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #7f948b">Waterton Canyon, South Platte, in winter · Mark Byzewski</p></div>
+      <div><div style="position: relative; height: 460px; overflow: hidden"><img loading="lazy" decoding="async" src="img-21925ca9ab.jpg" alt="A group in river gear and helmets on a boulder below huge red canyon walls, one pointing downstream" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%"></div><p style="margin: 10px 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #7f948b">Scouting from above, another river</p></div>
+    </figure>
+    <p style="margin: 0 0 30px">On the ice and in the gully, I was scared for myself, and I could do something about it: move faster, place better gear, make a call. On the river, I was scared for someone else, and for those two seconds there was nothing I could do. It was the only time in these stories that the margin wasn't mine to manage.</p>
+    <p style="margin: 0 0 30px">None of these came down to bad luck, and none of them was pure skill getting us out. On the ice, the mistake was mine. I rushed the anchor because I let someone else's discomfort set my pace. In the gully, we made a reasonable call off a forecast that turned out to be wrong, and then made a long string of fast, correct decisions. On the river, all I could do was be in the right place two seconds later. The jumper I interviewed would recognize all three. For them, fear is a notification, not a verdict.</p>
+    <p style="margin: 0 0 30px">Which brings me back to the easy answer from the beginning, that people like us are just wired for this. Maybe some of us are. But in every one of these moments, what mattered wasn't how much I wanted the feeling. It was a decision, made quickly, by someone who was scared.</p>
+    <p style="margin: 0">I still go out. I just think harder now about which part of a day I'm rushing, and why.</p>
+  </article>
+</section>
+
+<!-- ======================= FINALE ======================= -->
+<section style="padding: 140px 4vw 160px 8vw; background: #07110f">
+  <p style="margin: 0 0 40px; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #7f948b">What the research says, the second time</p>
+  <p style="margin: 0; max-width: 1100px; font-family: Archivo, sans-serif; font-stretch: 62%; font-weight: 900; font-size: clamp(80px, 10vw, 168px); line-height: 0.86; text-transform: uppercase; color: #e3ece8">Four sports. No single profile.</p>
+  <div style="display: flex; flex-wrap: wrap; gap: 64px; margin-top: 64px">
+    <p style="flex: 1 1 420px; margin: 0; max-width: 560px; font-family: Newsreader, Georgia, serif; font-size: 21px; line-height: 1.75; color: #c3d1cb">A 2024 review of 39 studies looked for a single "extreme sports personality" and didn't find one. The same person can be reckless on a river and careful on a ridge. <span style="color: #7f948b">Martinho et al. (2024), BMC Psychology</span></p>
+    <p style="flex: 1 1 420px; margin: 0; max-width: 560px; font-family: Newsreader, Georgia, serif; font-size: 21px; line-height: 1.75; color: #c3d1cb">Brymer and Schweitzer's participants didn't lack fear. They experienced it, managed it, lived with it and were changed by it: the four chapters of this page. <span style="color: #7f948b">Brymer &amp; Schweitzer (2013), Journal of Health Psychology</span></p>
+  </div>
+</section>
+
+<section style="position: relative; height: 1080px; overflow: hidden; background: #05070a">
+  <img loading="lazy" decoding="async" src="img-6e4de480f6.jpg" alt="A snow peak under a dark sky full of stars" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 70%">
+  <p style="position: absolute; left: 5vw; right: 4vw; top: 9%; margin: 0; font-family: Archivo, sans-serif; font-stretch: 62%; font-weight: 800; font-size: clamp(60px, 7.4vw, 120px); line-height: 0.9; text-transform: uppercase; color: #eef3f6">The margin isn't a number. It's a call you have to make <span style="color: #9fb6c3">again every time you go out.</span></p>
+</section>
+
+<footer style="padding: 80px 4vw 96px 8vw; background: #06080a; display: flex; flex-wrap: wrap; gap: 56px; font-size: 13px; line-height: 1.7; color: #9aa5ab">
+  <div style="flex: 2 1 480px; min-width: 0">
+    <p style="margin: 0 0 12px; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #7f8a91">Sources</p>
+    <p style="margin: 0 0 6px">Barlow, M., Woodman, T., &amp; Hardy, L. (2013). Great expectations: Different high-risk activities satisfy different motives. Journal of Personality and Social Psychology, 105(3), 458–475.</p>
+    <p style="margin: 0 0 6px">BASE Fatality List volunteers. (2015). BFL257: Dean Potter. BASE Fatality List.</p>
+    <p style="margin: 0 0 6px">Associated Press. (2015, May 18). 2 BASE jumpers die on wingsuit flight in Yosemite. Global News.</p>
+    <p style="margin: 0 0 6px">Brymer, E., &amp; Schweitzer, R. (2013). Extreme sports are good for your health. Journal of Health Psychology, 18(4), 477–487.</p>
+    <p style="margin: 0 0 6px">Martinho, D. V., et al. (2024). Psychological traits of extreme sport participants: A scoping review. BMC Psychology, 12, 544.</p>
+    <p style="margin: 0 0 6px">McEwan, D., Boudreau, P., Curran, T., &amp; Rhodes, R. E. (2019). Personality traits of high-risk sport participants: A meta-analysis. Journal of Research in Personality, 79, 83–93.</p>
+    <p style="margin: 0 0 20px">Roskelley, J. (2020). Howse Peak, East Face, new route and tragedy. American Alpine Journal.</p>
+    <p style="margin: 0">Interview: BASE jumper (209 jumps), personal communication, December 2026. Timecodes on the BASE frames are a design device.</p>
+  </div>
+  <div style="flex: 1 1 340px; min-width: 0">
+    <p style="margin: 0 0 12px; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #7f8a91">Photographs · Wikimedia Commons unless noted</p>
+    <p style="margin: 0 0 10px">Raphael Slawinski · Masa Sakano · Andy L · USDA Forest Service (public domain) · Jmp-base · Leo-setä · Cam Adams · "Seek writ awe there" (CC BY-SA 3.0) · Jarek Tuszyński (piton, CC BY-SA 4.0) · D&amp;RG Railfan (Animas at Eureka, CC BY 3.0) · Herzi Pinki (Soča logjam, CC BY-SA 4.0) · Mark Byzewski (Waterton Canyon, CC BY 2.0) · Unsplash: Jason Strull, Krzysztof Kowalik, Lane Smith, Maksim Samuilionak</p>
+    <p style="margin: 0 0 10px">Uncredited photographs and video stills in the Ice, Snow and Water chapters are the author's own. They come from other days out; none of the photographs on this page show the moments described in the essay.</p>
+    <p style="margin: 0">All images color-graded and cropped. CC BY-SA adaptations are shared under the same licenses.</p>
+  </div>
+</footer>
+
+</main>
+</body>
+</html>
